@@ -1,0 +1,39 @@
+﻿# Environment and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# ChromaDB and generated data
+vectorstore/
+chroma/
+*.db
+*.sqlite
+*.sqlite3
+
+# Model files and caches
+.cache/
+huggingface/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.h5
+*.keras
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
